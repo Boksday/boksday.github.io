@@ -276,7 +276,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 1
+      "popular": 13
     },
     {
       "id": "p-dusk",
@@ -538,7 +538,7 @@
       },
       "addedAt": "2026-10-01",
       "featured": null,
-      "popular": null
+      "popular": 30
     },
     {
       "id": "p-forest",
@@ -792,7 +792,7 @@
       },
       "addedAt": "2026-10-01",
       "featured": null,
-      "popular": null
+      "popular": 31
     },
     {
       "id": "p-neon",
@@ -1047,7 +1047,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 7,
-      "popular": null
+      "popular": 9
     },
     {
       "id": "p-pop",
@@ -1299,7 +1299,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 32
     },
     {
       "id": "p-fruit",
@@ -1556,7 +1556,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 11
+      "popular": 29
     },
     {
       "id": "p-candy",
@@ -1811,7 +1811,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 11
     },
     {
       "id": "p-tropic",
@@ -2067,7 +2067,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 12
     },
     {
       "id": "t-paper",
@@ -2547,7 +2547,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 5,
-      "popular": null
+      "popular": 2
     },
     {
       "id": "t-peach",
@@ -2719,7 +2719,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 16
     },
     {
       "id": "t-picnic",
@@ -2890,7 +2890,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 12
+      "popular": 47
     },
     {
       "id": "t-firefly",
@@ -3397,7 +3397,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 33
     },
     {
       "id": "t-pinstripe",
@@ -3896,7 +3896,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 34
     },
     {
       "id": "t-ocean",
@@ -4542,7 +4542,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 13
+      "popular": 48
     },
     {
       "id": "t-accent-ocean",
@@ -4688,7 +4688,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 35
     },
     {
       "id": "t-accent-forest",
@@ -5272,7 +5272,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 17
     },
     {
       "id": "s-cat-day",
@@ -5570,7 +5570,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 10,
-      "popular": 14
+      "popular": 8
     },
     {
       "id": "s-weather",
@@ -6006,7 +6006,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 18
     },
     {
       "id": "s-party",
@@ -6224,7 +6224,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 1
     },
     {
       "id": "s-dog-walk",
@@ -6522,7 +6522,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 36
     },
     {
       "id": "s-food",
@@ -6820,7 +6820,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 19
     },
     {
       "id": "s-study",
@@ -7038,7 +7038,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 37
     },
     {
       "id": "s-travel",
@@ -7256,7 +7256,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 20
     },
     {
       "id": "b-lines",
@@ -7386,7 +7386,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 6
+      "popular": 5
     },
     {
       "id": "b-crafts",
@@ -7541,7 +7541,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 25
     },
     {
       "id": "b-cute",
@@ -7671,7 +7671,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 26
     },
     {
       "id": "b-neon",
@@ -7801,7 +7801,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 7
+      "popular": 23
     },
     {
       "id": "b-corner",
@@ -7931,7 +7931,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 38
     },
     {
       "id": "b-nature",
@@ -8061,7 +8061,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 39
     },
     {
       "id": "m-pen",
@@ -8191,7 +8191,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 2
+      "popular": 3
     },
     {
       "id": "m-highlighter",
@@ -8321,7 +8321,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 10
+      "popular": 24
     },
     {
       "id": "m-crayon",
@@ -8451,7 +8451,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 40
     },
     {
       "id": "m-cat",
@@ -8581,7 +8581,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 6
     },
     {
       "id": "m-brush",
@@ -8711,7 +8711,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 9
+      "popular": 15
     },
     {
       "id": "m-stamp",
@@ -8841,7 +8841,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 8,
-      "popular": 5
+      "popular": 14
     },
     {
       "id": "m-sparkle",
@@ -8971,7 +8971,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 41
     },
     {
       "id": "m-pup",
@@ -9101,7 +9101,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 21
     },
     {
       "id": "m-bunny",
@@ -9231,7 +9231,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 42
     },
     {
       "id": "q-note",
@@ -9475,7 +9475,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 9,
-      "popular": null
+      "popular": 22
     },
     {
       "id": "q-stripe",
@@ -9693,7 +9693,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 8
+      "popular": 28
     },
     {
       "id": "q-dots",
@@ -9911,7 +9911,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 3
+      "popular": 7
     },
     {
       "id": "q-check",
@@ -10125,7 +10125,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 43
     },
     {
       "id": "q-cute",
@@ -10359,7 +10359,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 10
     },
     {
       "id": "q-paper",
@@ -10593,7 +10593,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 27
     },
     {
       "id": "q-night",
@@ -10803,7 +10803,7 @@
       "order": 580,
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 44
     },
     {
       "id": "q-flower",
@@ -11013,7 +11013,7 @@
       "order": 590,
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": null
+      "popular": 45
     },
     {
       "id": "t-paper-marble",
@@ -11072,7 +11072,7 @@
       "order": 2100,
       "addedAt": "2026-11-15",
       "featured": 2,
-      "popular": null,
+      "popular": 46,
       "data": {
         "base": "light",
         "highlightOpacity": 0.45,
