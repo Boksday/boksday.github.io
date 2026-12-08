@@ -11744,6 +11744,68 @@
           }
         ]
       }
+    },
+    {
+      "id": "winter-village",
+      "kind": "theme",
+      "name": {
+        "ko": "눈 쌓인 골목",
+        "en": "Snowy Village",
+        "en-GB": "Snowy Village",
+        "ja": "雪の路地",
+        "zh-Hans": "落雪小巷",
+        "zh-Hant": "落雪小巷",
+        "sv": "Snöig by",
+        "da": "Snelandsby",
+        "nb": "Snødekt landsby",
+        "nl": "Besneeuwd dorp",
+        "de": "Verschneites Dorf",
+        "fr": "Village enneigé",
+        "es": "Pueblo nevado",
+        "pt": "Aldeia nevada",
+        "it": "Borgo innevato",
+        "tr": "Karlı Köy",
+        "ru": "Заснеженная деревня",
+        "ar": "قرية ثلجية"
+      },
+      "description": {
+        "ko": "앱 화면에 눈이 내리는 겨울 골목을 입혀요.",
+        "en": "Let snow fall over a winter village across the app.",
+        "en-GB": "Let snow fall over a winter village across the app.",
+        "ja": "アプリを雪が降る冬の路地で彩りましょう。",
+        "zh-Hans": "让飘雪的冬日小巷装点整个应用。",
+        "zh-Hant": "讓飄雪的冬日小巷妝點整個應用程式。",
+        "sv": "Låt en snöig vinterby pryda appen.",
+        "da": "Lad en snedækket vinterlandsby pryde appen.",
+        "nb": "Pynt appen med en snødekt vinterlandsby.",
+        "nl": "Versier de app met een winters dorp waar sneeuw valt.",
+        "de": "Verwandle die App in ein verschneites Winterdorf.",
+        "fr": "Habillez l’application d’un village d’hiver sous la neige.",
+        "es": "Decora la aplicación con un pueblo invernal bajo la nieve.",
+        "pt": "Decora a aplicação com uma aldeia de inverno coberta de neve.",
+        "it": "Decora l’app con un borgo invernale sotto la neve.",
+        "tr": "Uygulamayı kar yağan bir kış köyüyle süsle.",
+        "ru": "Украсьте приложение зимней деревней, над которой идёт снег.",
+        "ar": "زيّن التطبيق بقرية شتوية تتساقط فوقها الثلوج."
+      },
+      "price": 300,
+      "startAt": null,
+      "endAt": null,
+      "minAppVersion": "1.4.2",
+      "tags": [
+        "new"
+      ],
+      "order": 2220,
+      "featured": 1,
+      "addedAt": "2026-12-07",
+      "data": {
+        "base": "light",
+        "colors": {
+          "background": "#F5F8FA"
+        },
+        "pattern": null,
+        "tabIcons": null
+      }
     }
   ],
   "banners": []
