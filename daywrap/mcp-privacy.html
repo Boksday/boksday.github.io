@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Daywrap 캘린더 연결 개인정보 · Calendar Privacy</title>
+  <title>Daywrap 연결 개인정보 · Connector Privacy</title>
   <link rel="stylesheet" href="mcp.css">
 </head>
 <body>
@@ -13,34 +13,36 @@
 </nav>
 <main>
   <section id="ko">
-    <h1>Daywrap 캘린더 연결 개인정보 처리 안내</h1>
+    <h1>Daywrap 연결 개인정보 처리 안내</h1>
     <p>이 안내는 Daywrap을 ChatGPT 또는 Claude에 연결할 때 적용됩니다. 캘린더의 저장·동기화와 계정 삭제에 관한 내용은 <a href="privacy.html">Daywrap 개인정보 처리방침</a>에서 확인할 수 있습니다.</p>
     <h2>처리하는 정보</h2>
-    <p>Daywrap은 로그인 제공자가 확인한 회원 번호, 연결한 AI 서비스, 선택한 권한을 사용해 해당 계정의 연결을 확인합니다. 캘린더 조회에는 읽기 권한이 필요하고, 개인 캘린더에 일정을 추가하려면 변경 권한도 필요합니다.</p>
-    <p>연결한 서비스가 도구를 호출하면 Daywrap은 요청에 맞는 캘린더 이름·식별자와 일정 제목·날짜·시간을 처리합니다. 일정을 추가할 때는 선택한 개인 캘린더에 그 일정 정보를 저장합니다. 연결된 서비스에는 요청을 처리하는 데 필요한 일정과 결과가 전달됩니다.</p>
-    <p>안정적인 운영과 한도 적용을 위해 계정별로 날짜, 호출한 도구와 연결 서비스, 호출·성공·실패 건수를 기록합니다. 이 사용량 기록에는 일정 제목이나 메모, 검색어, 위치 또는 기종을 저장하지 않습니다.</p>
+    <p>Daywrap은 로그인 제공자가 확인한 회원 번호, 연결한 AI 서비스, 동의한 권한으로 해당 계정의 접근을 확인합니다. 계정에 저장된 기록을 읽거나 변경할 때 기능별 권한을 확인합니다.</p>
+    <p>요청에 따라 캘린더, 일정, 할 일, 루틴의 제목과 본문, 날짜, 식별자, 완료 여부를 처리합니다. 월간 회고에는 관련 활동 기록이 포함될 수 있습니다. 꾸미기에는 보유 아이템과 적용 설정을, 스토어 조회에는 구매 가능 목록과 코인 잔액을 사용합니다. 문의를 조회하거나 보내면 문의 내용과 담당자 답변을 처리합니다. 연결한 AI 서비스에는 요청을 처리하는 데 필요한 데이터가 전달됩니다.</p>
+    <p>일정, 할 일, 문의 등에 결제 카드 정보, 정부 발급 식별번호, 비밀번호나 인증 코드, 보호 대상 의료정보를 입력하지 마세요.</p>
+    <p>서비스 운영과 이용 한도 관리를 위해 계정별로 날짜, 호출한 도구와 연결 서비스, 호출·성공·실패 건수를 기록합니다. 사용량 기록에서 작성한 내용, 검색어, 위치와 기종은 제외합니다.</p>
     <h2>저장 기간</h2>
     <ul>
       <li>일반 계정의 연결은 사용자가 해제하거나 접근 권한이 철회될 때까지 유지됩니다. 갱신 토큰은 확인용 해시로 보관합니다.</li>
       <li>사용량 건수는 90일, 호출 중복 집계 방지 기록은 7일, 일일 한도 기록은 날짜 기준 최대 2일의 만료 시각을 적용합니다. 실제 삭제는 서버의 정리 주기에 따릅니다.</li>
-      <li>일정은 Daywrap에서 지우거나 계정을 삭제할 때까지 계정 데이터로 보관합니다. 일정 추가 요청의 중복 저장을 방지하는 기록도 계정과 함께 관리합니다.</li>
+      <li>저장한 일정, 할 일, 루틴과 꾸미기 설정은 Daywrap에서 지우거나 계정을 삭제할 때까지 계정에 보관합니다. 문의 메시지의 보관 기준은 Daywrap 개인정보 처리방침을 따릅니다.</li>
     </ul>
     <h2>공유 상대와 연결 관리</h2>
     <p>Daywrap 서버는 Google Cloud와 Firebase에 있습니다. ChatGPT를 연결하면 OpenAI, Claude를 연결하면 Anthropic이 도구 결과를 받습니다. 해당 서비스에서 결과가 대화에 남거나 처리되는 방식은 각 서비스의 개인정보 설정과 정책을 따릅니다.</p>
     <p>ChatGPT 또는 Claude 설정에서 연결을 끌 수 있습니다. Daywrap 권한 철회나 정보 열람·삭제는 <a href="index.html">Daywrap 고객 지원</a>에 요청할 수 있어요. 연결을 끈 뒤에도 저장한 일정은 Daywrap에서 확인할 수 있습니다.</p>
   </section>
   <section id="en" lang="en">
-    <h1>Daywrap Calendar connector privacy notice</h1>
+    <h1>Daywrap connector privacy notice</h1>
     <p>This notice applies when you connect Daywrap to ChatGPT or Claude. See the <a href="privacy.html#en">Daywrap Privacy Policy</a> for calendar storage, sync, and account deletion.</p>
     <h2>Information we process</h2>
-    <p>Daywrap uses the account identifier verified by your sign-in provider, the AI service you connect, and the permissions you approve. Reading calendars requires read permission. Adding an event to a personal calendar also requires write permission.</p>
-    <p>When the connected service calls a tool, Daywrap processes the relevant calendar names and identifiers and event titles, dates, and times. When you add an event, Daywrap saves it to the selected personal calendar. The connected service receives the information and results it needs to answer your request.</p>
-    <p>To operate the connector and enforce quotas, Daywrap records the date, tool and connected service, and daily counts of calls, successes, and failures for each account. These usage records exclude event titles and notes, search terms, location, and device models.</p>
+    <p>Daywrap uses the account identifier verified by your sign-in provider, the AI service you connect, and the permissions you approve. Daywrap checks the permission for each feature when you read or change account records.</p>
+    <p>Depending on your request, Daywrap processes calendar, event, task, and routine titles and text, dates, identifiers, and completion status. Monthly reviews can include related activity. Decoration tools use owned items and decoration settings. Store tools use available items and your coin balance. Support tools process your messages and staff replies. The connected AI service receives the data needed to fulfill your request.</p>
+    <p>Keep card details, government identifiers, passwords, verification codes, and protected health information out of events, tasks, and support messages.</p>
+    <p>To operate the connector and enforce quotas, Daywrap records the date, tool and connected service, and daily counts of calls, successes, and failures for each account. These usage records exclude the contents of your records, search terms, location, and device models.</p>
     <h2>Retention</h2>
     <ul>
       <li>For regular accounts, the connection stays active until the user disconnects or access is revoked. Daywrap stores verification hashes of refresh tokens.</li>
       <li>Usage counts expire after 90 days, duplicate-count prevention records after 7 days, and daily limit records within 2 days of the recorded date. Deletion follows the server’s cleanup schedule.</li>
-      <li>Calendar events remain part of your Daywrap account until you delete them or delete your account. Daywrap keeps records that prevent duplicate event creation with your account.</li>
+      <li>Saved events, tasks, routines, and decoration settings remain in your Daywrap account until you delete them or your account. The Daywrap Privacy Policy describes retention for support messages.</li>
     </ul>
     <h2>Recipients and controls</h2>
     <p>Daywrap uses Google Cloud and Firebase to operate the connector. When you connect ChatGPT, OpenAI receives tool results. When you connect Claude, Anthropic receives those results. Their privacy policies and settings govern how results are processed or retained in conversations.</p>
