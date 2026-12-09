@@ -15,9 +15,19 @@
   <section id="ko">
     <h1>Daywrap 캘린더 연결</h1>
     <p>ChatGPT나 Claude에서 Daywrap 캘린더를 찾고, 일정 목록을 읽거나 개인 캘린더에 새 일정을 넣을 수 있어요.</p>
-    <h2>계정 연결</h2>
+    <h2 id="chatgpt">ChatGPT에 직접 추가</h2>
+    <p>ChatGPT 웹에서 커스텀 MCP 서버를 추가할 수 있는 계정으로 진행해 주세요.</p>
     <ol>
-      <li>사용하는 서비스의 플러그인이나 커넥터 목록에 Daywrap이 표시되면 선택하고 연결하세요.</li>
+      <li><a href="https://chatgpt.com/plugins">ChatGPT 플러그인</a>에서 + 버튼을 누르고 <strong>Add custom MCP server</strong>를 선택하세요.</li>
+      <li>이름에 <strong>Daywrap</strong>을 입력하고 아래 주소를 서버 URL에 붙여넣으세요.</li>
+      <li>인증 방식으로 <strong>OAuth</strong>, 클라이언트 방식으로 <strong>Client ID Metadata Document (CIMD)</strong>를 선택하세요. 클라이언트 ID와 시크릿은 비워 두세요.</li>
+      <li>플러그인을 만든 뒤 연결하고, 채팅에서 <strong>@Daywrap</strong>을 선택하세요.</li>
+    </ol>
+    <p>MCP 서버 주소<br><code>https://mcp.bysideapps.com/mcp</code></p>
+    <p>추가 메뉴가 보이지 않으면 <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">계정과 워크스페이스의 연결 권한</a>을 확인해 주세요.</p>
+    <h2>Daywrap 계정으로 로그인</h2>
+    <ol>
+      <li>Claude에서는 커넥터 목록에서 Daywrap을 선택해 연결하세요.</li>
       <li>Daywrap 앱이나 웹에서 쓰는 Apple, Google 또는 카카오 계정으로 로그인하세요. 로그인 방법이 다르면 다른 Daywrap 계정이 열릴 수 있어요.</li>
       <li>일정 조회만 필요하면 읽기 권한을 선택하세요. 일정을 추가하려면 캘린더 변경 권한을 허용해야 해요.</li>
     </ol>
@@ -34,9 +44,19 @@
   <section id="en" lang="en">
     <h1>Connect Daywrap Calendar</h1>
     <p>Use ChatGPT or Claude to find your calendars, look up events, or add an event to a personal Daywrap calendar.</p>
-    <h2>Connect your account</h2>
+    <h2 id="chatgpt-en">Add Daywrap directly in ChatGPT</h2>
+    <p>Use ChatGPT on the web with an account that can add custom MCP servers.</p>
     <ol>
-      <li>When Daywrap appears in your service’s plugin or connector directory, select it and connect.</li>
+      <li>In <a href="https://chatgpt.com/plugins">ChatGPT Plugins</a>, select the plus button and choose <strong>Add custom MCP server</strong>.</li>
+      <li>Enter <strong>Daywrap</strong> as the name and paste the address below into the server URL field.</li>
+      <li>Choose <strong>OAuth</strong> and <strong>Client ID Metadata Document (CIMD)</strong>. Leave the client ID and client secret blank.</li>
+      <li>Create and connect the plugin, then select <strong>@Daywrap</strong> in a chat.</li>
+    </ol>
+    <p>MCP server URL<br><code>https://mcp.bysideapps.com/mcp</code></p>
+    <p>If the add option is unavailable, check your <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">account and workspace permissions</a>.</p>
+    <h2>Sign in to Daywrap</h2>
+    <ol>
+      <li>In Claude, select Daywrap in your connector directory and connect.</li>
       <li>Sign in with the Apple, Google, or Kakao account you use in Daywrap. A different sign-in method may open a different Daywrap account.</li>
       <li>Choose read access to look up events. To add events, allow calendar changes.</li>
     </ol>
