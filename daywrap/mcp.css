@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light dark;
+  font: 16px/1.65 system-ui, sans-serif;
+  background: #fafaf9;
+  color: #18181a;
+}
+body { margin: 0 auto; max-width: 44rem; padding: 1.5rem 1.25rem 4rem; }
+nav { display: flex; flex-wrap: wrap; gap: .875rem; }
+section + section { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #aaa; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { margin-top: 1.7rem; font-size: 1.15rem; }
+a { color: inherit; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (prefers-color-scheme: dark) {
+  :root { background: #151516; color: #f4f4f5; }
+}

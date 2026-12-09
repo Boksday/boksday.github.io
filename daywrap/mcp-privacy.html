@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daywrap 캘린더 연결 개인정보 · Calendar Privacy</title>
+  <link rel="stylesheet" href="mcp.css">
+</head>
+<body>
+<nav aria-label="문서">
+  <a href="#ko">한국어</a><a href="#en" lang="en">English</a>
+  <a href="mcp.html">연결 방법</a><a href="terms.html">이용약관</a>
+</nav>
+<main>
+  <section id="ko">
+    <h1>Daywrap 캘린더 연결 개인정보 처리 안내</h1>
+    <p>이 안내는 Daywrap을 ChatGPT 또는 Claude에 연결할 때 적용됩니다. 캘린더의 저장·동기화와 계정 삭제에 관한 내용은 <a href="privacy.html">Daywrap 개인정보 처리방침</a>에서 확인할 수 있습니다.</p>
+    <h2>처리하는 정보</h2>
+    <p>Daywrap은 로그인 제공자가 확인한 회원 번호, 연결한 AI 서비스, 선택한 권한을 사용해 해당 계정의 연결을 확인합니다. 캘린더 조회에는 읽기 권한이 필요하고, 개인 캘린더에 일정을 추가하려면 변경 권한도 필요합니다.</p>
+    <p>연결한 서비스가 도구를 호출하면 Daywrap은 요청에 맞는 캘린더 이름·식별자와 일정 제목·날짜·시간을 처리합니다. 일정을 추가할 때는 선택한 개인 캘린더에 그 일정 정보를 저장합니다. 연결된 서비스에는 요청을 처리하는 데 필요한 일정과 결과가 전달됩니다.</p>
+    <p>안정적인 운영과 한도 적용을 위해 계정별로 날짜, 호출한 도구와 연결 서비스, 호출·성공·실패 건수를 기록합니다. 이 사용량 기록에는 일정 제목이나 메모, 검색어, 위치 또는 기종을 저장하지 않습니다.</p>
+    <h2>저장 기간</h2>
+    <ul>
+      <li>일반 계정의 연결은 처음 승인하거나 토큰을 마지막으로 갱신한 시점부터 30일간 유효합니다. 갱신 토큰은 확인용 해시로 보관합니다.</li>
+      <li>사용량 건수는 90일, 호출 중복 집계 방지 기록은 7일, 일일 한도 기록은 날짜 기준 최대 2일의 만료 시각을 적용합니다. 실제 삭제는 서버의 정리 주기에 따릅니다.</li>
+      <li>일정은 Daywrap에서 지우거나 계정을 삭제할 때까지 계정 데이터로 보관합니다. 일정 추가 요청의 중복 저장을 방지하는 기록도 계정과 함께 관리합니다.</li>
+    </ul>
+    <h2>공유 상대와 연결 관리</h2>
+    <p>Daywrap 서버는 Google Cloud와 Firebase에 있습니다. ChatGPT를 연결하면 OpenAI, Claude를 연결하면 Anthropic이 도구 결과를 받습니다. 해당 서비스에서 결과가 대화에 남거나 처리되는 방식은 각 서비스의 개인정보 설정과 정책을 따릅니다.</p>
+    <p>ChatGPT 또는 Claude 설정에서 연결을 끌 수 있습니다. Daywrap 권한 철회나 정보 열람·삭제는 <a href="index.html">Daywrap 고객 지원</a>에 요청할 수 있어요. 연결을 끈 뒤에도 저장한 일정은 Daywrap에서 확인할 수 있습니다.</p>
+  </section>
+  <section id="en" lang="en">
+    <h1>Daywrap Calendar connector privacy notice</h1>
+    <p>This notice applies when you connect Daywrap to ChatGPT or Claude. See the <a href="privacy.html#en">Daywrap Privacy Policy</a> for calendar storage, sync, and account deletion.</p>
+    <h2>Information we process</h2>
+    <p>Daywrap uses the account identifier verified by your sign-in provider, the AI service you connect, and the permissions you approve. Reading calendars requires read permission. Adding an event to a personal calendar also requires write permission.</p>
+    <p>When the connected service calls a tool, Daywrap processes the relevant calendar names and identifiers and event titles, dates, and times. When you add an event, Daywrap saves it to the selected personal calendar. The connected service receives the information and results it needs to answer your request.</p>
+    <p>To operate the connector and enforce quotas, Daywrap records the date, tool and connected service, and daily counts of calls, successes, and failures for each account. These usage records exclude event titles and notes, search terms, location, and device models.</p>
+    <h2>Retention</h2>
+    <ul>
+      <li>For regular accounts, the connection is valid for 30 days after initial authorization or the last successful token refresh. Daywrap stores verification hashes of refresh tokens.</li>
+      <li>Usage counts expire after 90 days, duplicate-count prevention records after 7 days, and daily limit records within 2 days of the recorded date. Deletion follows the server’s cleanup schedule.</li>
+      <li>Calendar events remain part of your Daywrap account until you delete them or delete your account. Daywrap keeps records that prevent duplicate event creation with your account.</li>
+    </ul>
+    <h2>Recipients and controls</h2>
+    <p>Daywrap uses Google Cloud and Firebase to operate the connector. When you connect ChatGPT, OpenAI receives tool results. When you connect Claude, Anthropic receives those results. Their privacy policies and settings govern how results are processed or retained in conversations.</p>
+    <p>Disconnect Daywrap from the ChatGPT or Claude settings. You can request access to or deletion of your information, or ask us to revoke a connection, at <a href="index.html">Daywrap Support</a>. Disconnecting leaves your saved events in Daywrap.</p>
+  </section>
+</main>
+</body>
+</html>
