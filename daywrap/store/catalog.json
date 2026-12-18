@@ -276,7 +276,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 13
+      "popular": 1
     },
     {
       "id": "p-dusk",
@@ -538,7 +538,7 @@
       },
       "addedAt": "2026-10-01",
       "featured": null,
-      "popular": 30
+      "popular": 37
     },
     {
       "id": "p-forest",
@@ -792,7 +792,7 @@
       },
       "addedAt": "2026-10-01",
       "featured": null,
-      "popular": 31
+      "popular": 16
     },
     {
       "id": "p-neon",
@@ -1047,7 +1047,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 7,
-      "popular": 9
+      "popular": 8
     },
     {
       "id": "p-pop",
@@ -1299,7 +1299,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 32
+      "popular": 38
     },
     {
       "id": "p-fruit",
@@ -1556,7 +1556,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 29
+      "popular": 36
     },
     {
       "id": "p-candy",
@@ -1811,7 +1811,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 11
+      "popular": 25
     },
     {
       "id": "p-tropic",
@@ -2067,7 +2067,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 12
+      "popular": 26
     },
     {
       "id": "t-paper",
@@ -2547,7 +2547,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 5,
-      "popular": 2
+      "popular": 11
     },
     {
       "id": "t-peach",
@@ -2719,7 +2719,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 16
+      "popular": 28
     },
     {
       "id": "t-picnic",
@@ -2890,7 +2890,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 47
+      "popular": 50
     },
     {
       "id": "t-firefly",
@@ -3397,7 +3397,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 33
+      "popular": 39
     },
     {
       "id": "t-pinstripe",
@@ -3896,7 +3896,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 34
+      "popular": 40
     },
     {
       "id": "t-ocean",
@@ -4542,7 +4542,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 48
+      "popular": 51
     },
     {
       "id": "t-accent-ocean",
@@ -4688,7 +4688,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 35
+      "popular": 41
     },
     {
       "id": "t-accent-forest",
@@ -5272,7 +5272,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 17
+      "popular": 29
     },
     {
       "id": "s-cat-day",
@@ -5570,7 +5570,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 10,
-      "popular": 8
+      "popular": 23
     },
     {
       "id": "s-weather",
@@ -5788,7 +5788,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 4
+      "popular": 6
     },
     {
       "id": "s-life",
@@ -6006,7 +6006,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 18
+      "popular": 4
     },
     {
       "id": "s-party",
@@ -6224,7 +6224,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 1
+      "popular": 2
     },
     {
       "id": "s-dog-walk",
@@ -6522,7 +6522,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 36
+      "popular": 42
     },
     {
       "id": "s-food",
@@ -6820,7 +6820,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 19
+      "popular": 20
     },
     {
       "id": "s-study",
@@ -7038,7 +7038,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 37
+      "popular": 5
     },
     {
       "id": "s-travel",
@@ -7256,7 +7256,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 20
+      "popular": 30
     },
     {
       "id": "b-lines",
@@ -7386,7 +7386,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 5
+      "popular": 7
     },
     {
       "id": "b-crafts",
@@ -7541,7 +7541,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 25
+      "popular": 14
     },
     {
       "id": "b-cute",
@@ -7671,7 +7671,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 26
+      "popular": 33
     },
     {
       "id": "b-neon",
@@ -7801,7 +7801,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 23
+      "popular": 32
     },
     {
       "id": "b-corner",
@@ -7931,7 +7931,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 38
+      "popular": 43
     },
     {
       "id": "b-nature",
@@ -8061,7 +8061,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 39
+      "popular": 44
     },
     {
       "id": "m-pen",
@@ -8321,7 +8321,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 24
+      "popular": 10
     },
     {
       "id": "m-crayon",
@@ -8451,7 +8451,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 40
+      "popular": 17
     },
     {
       "id": "m-cat",
@@ -8581,7 +8581,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 6
+      "popular": 21
     },
     {
       "id": "m-brush",
@@ -8711,7 +8711,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 15
+      "popular": 27
     },
     {
       "id": "m-stamp",
@@ -8841,7 +8841,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 8,
-      "popular": 14
+      "popular": 15
     },
     {
       "id": "m-sparkle",
@@ -8971,7 +8971,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 41
+      "popular": 18
     },
     {
       "id": "m-pup",
@@ -9101,7 +9101,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 21
+      "popular": 31
     },
     {
       "id": "m-bunny",
@@ -9231,7 +9231,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 42
+      "popular": 45
     },
     {
       "id": "q-note",
@@ -9475,7 +9475,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": 9,
-      "popular": 22
+      "popular": 9
     },
     {
       "id": "q-stripe",
@@ -9693,7 +9693,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 28
+      "popular": 35
     },
     {
       "id": "q-dots",
@@ -9911,7 +9911,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 7
+      "popular": 22
     },
     {
       "id": "q-check",
@@ -10125,7 +10125,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 43
+      "popular": 46
     },
     {
       "id": "q-cute",
@@ -10359,7 +10359,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 10
+      "popular": 24
     },
     {
       "id": "q-paper",
@@ -10593,7 +10593,7 @@
       },
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 27
+      "popular": 34
     },
     {
       "id": "q-night",
@@ -10803,7 +10803,7 @@
       "order": 580,
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 44
+      "popular": 47
     },
     {
       "id": "q-flower",
@@ -11013,7 +11013,289 @@
       "order": 590,
       "addedAt": "2026-11-20",
       "featured": null,
-      "popular": 45
+      "popular": 48
+    },
+    {
+      "id": "p-candy111",
+      "kind": "palette",
+      "name": {
+        "ko": "인쇄소 잉크",
+        "en": "Print inks",
+        "en-GB": "Print inks",
+        "ja": "印刷所のインク",
+        "zh-Hans": "印刷油墨",
+        "zh-Hant": "印刷油墨",
+        "sv": "Tryckfärger",
+        "da": "Trykfarver",
+        "nb": "Trykkfarger",
+        "nl": "Drukinkten",
+        "de": "Druckfarben",
+        "fr": "Encres d’imprimerie",
+        "es": "Tintas de imprenta",
+        "pt": "Tintas de impressão",
+        "it": "Inchiostri di stampa",
+        "tr": "Baskı mürekkepleri",
+        "ru": "Печатные краски",
+        "ar": "أحبار الطباعة"
+      },
+      "description": {
+        "ko": "인쇄소 잉크. 기록을 구분하기 좋은 여섯 가지 색.",
+        "en": "Print inks. Six coordinated colors for organizing your days.",
+        "en-GB": "Print inks. Six coordinated colors for organizing your days.",
+        "ja": "印刷所のインク. 記録を分ける六つの色。",
+        "zh-Hans": "印刷油墨. 六种协调颜色，区分每日记录。",
+        "zh-Hant": "印刷油墨. 六種協調顏色，區分每日紀錄。",
+        "sv": "Tryckfärger. Sex samstämda färger för dina dagar.",
+        "da": "Trykfarver. Seks afstemte farver til dine dage.",
+        "nb": "Trykkfarger. Seks samstemte farger til dagene dine.",
+        "nl": "Drukinkten. Zes bijpassende kleuren om je dagen in te delen.",
+        "de": "Druckfarben. Sechs abgestimmte Farben für deine Tage.",
+        "fr": "Encres d’imprimerie. Six couleurs assorties pour organiser vos journées.",
+        "es": "Tintas de imprenta. Seis colores coordinados para organizar tus días.",
+        "pt": "Tintas de impressão. Seis cores coordenadas para organizar seus dias.",
+        "it": "Inchiostri di stampa. Sei colori coordinati per organizzare le tue giornate.",
+        "tr": "Baskı mürekkepleri. Günlerinizi düzenlemek için altı uyumlu renk.",
+        "ru": "Печатные краски. Шесть сочетающихся цветов для ваших записей.",
+        "ar": "أحبار الطباعة. ستة ألوان متناسقة لتنظيم أيامك."
+      },
+      "price": 100,
+      "startAt": null,
+      "endAt": null,
+      "rev": null,
+      "minAppVersion": "1.1.1",
+      "asset": "colors/p-candy111.json",
+      "files": 1,
+      "tags": [
+        "new",
+        "cute"
+      ],
+      "order": 680,
+      "addedAt": "2026-10-27",
+      "featured": null,
+      "popular": 19,
+      "data": {
+        "thumbnail": {
+          "kind": "tubes",
+          "seed": "p-candy111",
+          "layout": "3x2",
+          "colors": [
+            "p-candy111.0",
+            "p-candy111.1",
+            "p-candy111.2",
+            "p-candy111.3",
+            "p-candy111.4",
+            "p-candy111.5"
+          ],
+          "cap": {
+            "light": "#C9C9C6",
+            "dark": "#6B6B70"
+          },
+          "tab": {
+            "kind": "tubeBodies",
+            "layout": "3x2"
+          }
+        },
+        "colors": [
+          {
+            "id": "p-candy111.0",
+            "name": {
+              "ko": "빨강",
+              "en": "Red",
+              "en-GB": "Red",
+              "ja": "レッド",
+              "zh-Hans": "红色",
+              "zh-Hant": "紅色",
+              "sv": "Röd",
+              "da": "Rød",
+              "nb": "Rød",
+              "nl": "Rood",
+              "de": "Rot",
+              "fr": "Rouge",
+              "es": "Rojo",
+              "pt": "Vermelho",
+              "it": "Rosso",
+              "tr": "Kırmızı",
+              "ru": "Красный",
+              "ar": "أحمر"
+            },
+            "light": {
+              "dot": "#EC4242",
+              "soft": "#FCF0F0",
+              "text": "#5D2022"
+            },
+            "dark": {
+              "dot": "#EC4242",
+              "soft": "#7C2526",
+              "text": "#F5B8B8"
+            }
+          },
+          {
+            "id": "p-candy111.1",
+            "name": {
+              "ko": "노랑",
+              "en": "Yellow",
+              "en-GB": "Yellow",
+              "ja": "イエロー",
+              "zh-Hans": "黄色",
+              "zh-Hant": "黃色",
+              "sv": "Gul",
+              "da": "Gul",
+              "nb": "Gul",
+              "nl": "Geel",
+              "de": "Gelb",
+              "fr": "Jaune",
+              "es": "Amarillo",
+              "pt": "Amarelo",
+              "it": "Giallo",
+              "tr": "Sarı",
+              "ru": "Жёлтый",
+              "ar": "أصفر"
+            },
+            "light": {
+              "dot": "#D2D22D",
+              "soft": "#F9F9EF",
+              "text": "#52521D"
+            },
+            "dark": {
+              "dot": "#D2D22D",
+              "soft": "#474719",
+              "text": "#E8E8B5"
+            }
+          },
+          {
+            "id": "p-candy111.2",
+            "name": {
+              "ko": "파랑",
+              "en": "Blue",
+              "en-GB": "Blue",
+              "ja": "ブルー",
+              "zh-Hans": "蓝色",
+              "zh-Hant": "藍色",
+              "sv": "Blå",
+              "da": "Blå",
+              "nb": "Blå",
+              "nl": "Blauw",
+              "de": "Blau",
+              "fr": "Bleu",
+              "es": "Azul",
+              "pt": "Azul",
+              "it": "Blu",
+              "tr": "Mavi",
+              "ru": "Синий",
+              "ar": "أزرق"
+            },
+            "light": {
+              "dot": "#78A5E1",
+              "soft": "#F2F5FB",
+              "text": "#314159"
+            },
+            "dark": {
+              "dot": "#78A5E1",
+              "soft": "#33455F",
+              "text": "#C4D4EF"
+            }
+          },
+          {
+            "id": "p-candy111.3",
+            "name": {
+              "ko": "오렌지",
+              "en": "Orange",
+              "en-GB": "Orange",
+              "ja": "オレンジ",
+              "zh-Hans": "橙色",
+              "zh-Hant": "橙色",
+              "sv": "Orange",
+              "da": "Orange",
+              "nb": "Oransje",
+              "nl": "Oranje",
+              "de": "Orange",
+              "fr": "Orange",
+              "es": "Naranja",
+              "pt": "Laranja",
+              "it": "Arancione",
+              "tr": "Turuncu",
+              "ru": "Оранжевый",
+              "ar": "برتقالي"
+            },
+            "light": {
+              "dot": "#FD8C00",
+              "soft": "#FFF3EF",
+              "text": "#633818"
+            },
+            "dark": {
+              "dot": "#FD8C00",
+              "soft": "#633714",
+              "text": "#FECBB3"
+            }
+          },
+          {
+            "id": "p-candy111.4",
+            "name": {
+              "ko": "라임",
+              "en": "Lime",
+              "en-GB": "Lime",
+              "ja": "ライム",
+              "zh-Hans": "青柠",
+              "zh-Hant": "青檸",
+              "sv": "Lime",
+              "da": "Lime",
+              "nb": "Lime",
+              "nl": "Limoen",
+              "de": "Limette",
+              "fr": "Citron vert",
+              "es": "Lima",
+              "pt": "Verde-limão",
+              "it": "Lime",
+              "tr": "Misket limonu",
+              "ru": "Лайм",
+              "ar": "ليموني"
+            },
+            "light": {
+              "dot": "#87B400",
+              "soft": "#F3F6EF",
+              "text": "#364718"
+            },
+            "dark": {
+              "dot": "#87B400",
+              "soft": "#384B14",
+              "text": "#C9DAB3"
+            }
+          },
+          {
+            "id": "p-candy111.5",
+            "name": {
+              "ko": "핫핑크",
+              "en": "Hot pink",
+              "en-GB": "Hot pink",
+              "ja": "ホットピンク",
+              "zh-Hans": "亮粉",
+              "zh-Hant": "亮粉",
+              "sv": "Knallrosa",
+              "da": "Pink",
+              "nb": "Knallrosa",
+              "nl": "Felroze",
+              "de": "Pink",
+              "fr": "Rose vif",
+              "es": "Rosa intenso",
+              "pt": "Rosa-choque",
+              "it": "Rosa shocking",
+              "tr": "Canlı pembe",
+              "ru": "Ярко-розовый",
+              "ar": "وردي فاقع"
+            },
+            "light": {
+              "dot": "#EB6B98",
+              "soft": "#FCF1F4",
+              "text": "#5C2C3D"
+            },
+            "dark": {
+              "dot": "#EB6B98",
+              "soft": "#6B3245",
+              "text": "#F4C1CF"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "t-paper-marble",
@@ -11072,7 +11354,7 @@
       "order": 2100,
       "addedAt": "2026-11-15",
       "featured": 2,
-      "popular": 46,
+      "popular": 49,
       "data": {
         "base": "light",
         "highlightOpacity": 0.45,
@@ -11484,7 +11766,7 @@
       "order": 2120,
       "addedAt": "2026-11-15",
       "featured": 4,
-      "popular": null,
+      "popular": 12,
       "data": {
         "styles": [
           {
@@ -11744,6 +12026,262 @@
           }
         ]
       }
+    },
+    {
+      "id": "p-christmas",
+      "kind": "palette",
+      "name": {
+        "ko": "크리스마스 색",
+        "en": "Christmas Colours",
+        "en-GB": "Christmas Colours",
+        "ja": "クリスマスカラー",
+        "zh-Hans": "圣诞色",
+        "zh-Hant": "聖誕色",
+        "sv": "Julfärger",
+        "da": "Julefarver",
+        "nb": "Julefarger",
+        "nl": "Kerstkleuren",
+        "de": "Weihnachtsfarben",
+        "fr": "Couleurs de Noël",
+        "es": "Colores navideños",
+        "pt": "Cores de Natal",
+        "it": "Colori di Natale",
+        "tr": "Noel renkleri",
+        "ru": "Цвета Рождества",
+        "ar": "ألوان الميلاد"
+      },
+      "description": {
+        "ko": "솔잎과 붉은 열매 등 겨울에 어울리는 여섯 색.",
+        "en": "Six winter colours, from pine to red berry.",
+        "en-GB": "Six winter colors, from pine to red berry.",
+        "ja": "松葉や赤い実など冬の6色。",
+        "zh-Hans": "从松绿到红莓的六种冬日色彩。",
+        "zh-Hant": "從松綠到紅莓的六種冬日色彩。",
+        "sv": "Sex vintriga färger.",
+        "da": "Seks vinterfarver.",
+        "nb": "Seks vinterfarger.",
+        "nl": "Zes winterkleuren.",
+        "de": "Sechs Winterfarben.",
+        "fr": "Six couleurs d’hiver.",
+        "es": "Seis colores de invierno.",
+        "pt": "Seis cores de inverno.",
+        "it": "Sei colori invernali.",
+        "tr": "Altı kış rengi.",
+        "ru": "Шесть зимних цветов.",
+        "ar": "ستة ألوان شتوية."
+      },
+      "price": 100,
+      "startAt": null,
+      "endAt": null,
+      "minAppVersion": "1.1.7",
+      "tags": [
+        "new"
+      ],
+      "order": 2170,
+      "addedAt": "2026-11-26",
+      "data": {
+        "colors": [
+          {
+            "id": "christmas-pine",
+            "name": {
+              "ko": "솔잎",
+              "en": "Pine",
+              "en-GB": "Pine",
+              "ja": "松葉",
+              "zh-Hans": "松绿",
+              "zh-Hant": "松綠",
+              "sv": "Tallbarr",
+              "da": "Fyr",
+              "nb": "Furu",
+              "nl": "Dennen",
+              "de": "Kiefer",
+              "fr": "Pin",
+              "es": "Pino",
+              "pt": "Pinheiro",
+              "it": "Pino",
+              "tr": "Çam",
+              "ru": "Хвоя",
+              "ar": "صنوبر"
+            },
+            "light": {
+              "dot": "#428362",
+              "soft": "#DFEFE2",
+              "text": "#244735"
+            },
+            "dark": {
+              "dot": "#428362",
+              "soft": "#294839",
+              "text": "#A9DEB8"
+            }
+          },
+          {
+            "id": "christmas-berry",
+            "name": {
+              "ko": "붉은 열매",
+              "en": "Red Berry",
+              "en-GB": "Red Berry",
+              "ja": "赤い実",
+              "zh-Hans": "红莓",
+              "zh-Hant": "紅莓",
+              "sv": "Rött bär",
+              "da": "Rødt bær",
+              "nb": "Rødt bær",
+              "nl": "Rode bes",
+              "de": "Rote Beere",
+              "fr": "Baie rouge",
+              "es": "Baya roja",
+              "pt": "Fruta vermelha",
+              "it": "Bacca rossa",
+              "tr": "Kırmızı yemiş",
+              "ru": "Красная ягода",
+              "ar": "توت أحمر"
+            },
+            "light": {
+              "dot": "#BB5763",
+              "soft": "#F8E3E5",
+              "text": "#7B2C39"
+            },
+            "dark": {
+              "dot": "#BB5763",
+              "soft": "#573541",
+              "text": "#F3B7B9"
+            }
+          },
+          {
+            "id": "christmas-gold",
+            "name": {
+              "ko": "전구빛",
+              "en": "Warm Gold",
+              "en-GB": "Warm Gold",
+              "ja": "電球色",
+              "zh-Hans": "暖金",
+              "zh-Hant": "暖金",
+              "sv": "Varmt guld",
+              "da": "Varmt guld",
+              "nb": "Varmt gull",
+              "nl": "Warm goud",
+              "de": "Warmes Gold",
+              "fr": "Or chaud",
+              "es": "Oro cálido",
+              "pt": "Dourado quente",
+              "it": "Oro caldo",
+              "tr": "Sıcak altın",
+              "ru": "Тёплое золото",
+              "ar": "ذهبي دافئ"
+            },
+            "light": {
+              "dot": "#D6A356",
+              "soft": "#F8ECCF",
+              "text": "#694618"
+            },
+            "dark": {
+              "dot": "#D6A356",
+              "soft": "#544125",
+              "text": "#F6DA99"
+            }
+          },
+          {
+            "id": "christmas-cream",
+            "name": {
+              "ko": "바닐라 크림",
+              "en": "Vanilla Cream",
+              "en-GB": "Vanilla Cream",
+              "ja": "バニラクリーム",
+              "zh-Hans": "香草奶油",
+              "zh-Hant": "香草奶油",
+              "sv": "Vaniljkräm",
+              "da": "Vaniljecreme",
+              "nb": "Vaniljekrem",
+              "nl": "Vanillecrème",
+              "de": "Vanillecreme",
+              "fr": "Crème vanille",
+              "es": "Crema de vainilla",
+              "pt": "Creme de baunilha",
+              "it": "Crema alla vaniglia",
+              "tr": "Vanilya kreması",
+              "ru": "Ванильный крем",
+              "ar": "كريمة الفانيليا"
+            },
+            "light": {
+              "dot": "#DEBE98",
+              "soft": "#FAEDDC",
+              "text": "#674933"
+            },
+            "dark": {
+              "dot": "#DEBE98",
+              "soft": "#554435",
+              "text": "#F2D9B9"
+            }
+          },
+          {
+            "id": "christmas-cocoa",
+            "name": {
+              "ko": "코코아",
+              "en": "Cocoa",
+              "en-GB": "Cocoa",
+              "ja": "ココア",
+              "zh-Hans": "可可",
+              "zh-Hant": "可可",
+              "sv": "Kakao",
+              "da": "Kakao",
+              "nb": "Kakao",
+              "nl": "Cacao",
+              "de": "Kakao",
+              "fr": "Cacao",
+              "es": "Cacao",
+              "pt": "Cacau",
+              "it": "Cacao",
+              "tr": "Kakao",
+              "ru": "Какао",
+              "ar": "كاكاو"
+            },
+            "light": {
+              "dot": "#A47860",
+              "soft": "#EDE1D9",
+              "text": "#57392F"
+            },
+            "dark": {
+              "dot": "#A47860",
+              "soft": "#523C32",
+              "text": "#E8C5AE"
+            }
+          },
+          {
+            "id": "christmas-snow",
+            "name": {
+              "ko": "눈송이",
+              "en": "Snowflake",
+              "en-GB": "Snowflake",
+              "ja": "雪の結晶",
+              "zh-Hans": "雪花",
+              "zh-Hant": "雪花",
+              "sv": "Snöflinga",
+              "da": "Snefnug",
+              "nb": "Snøfnugg",
+              "nl": "Sneeuwvlok",
+              "de": "Schneeflocke",
+              "fr": "Flocon",
+              "es": "Copo de nieve",
+              "pt": "Floco de neve",
+              "it": "Fiocco di neve",
+              "tr": "Kar tanesi",
+              "ru": "Снежинка",
+              "ar": "ندفة ثلج"
+            },
+            "light": {
+              "dot": "#6594AA",
+              "soft": "#E2EEF3",
+              "text": "#315775"
+            },
+            "dark": {
+              "dot": "#6594AA",
+              "soft": "#2D4555",
+              "text": "#BADEEC"
+            }
+          }
+        ]
+      },
+      "popular": 13
     },
     {
       "id": "winter-village",
