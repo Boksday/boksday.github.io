@@ -12491,7 +12491,11 @@
             ]
           }
         }
-      }
+      },
+      "thumbnail": "thumbnails/t-observatory.webp",
+      "detailImages": [
+        "showcase/t-observatory.webp"
+      ]
     },
     {
       "id": "q-handmade-paper",
@@ -12782,7 +12786,11 @@
             "ink": "dot"
           }
         ]
-      }
+      },
+      "thumbnail": "thumbnails/q-handmade-paper.webp",
+      "detailImages": [
+        "showcase/q-handmade-paper.webp"
+      ]
     },
     {
       "id": "m-stationery",
@@ -12943,7 +12951,11 @@
             }
           }
         ]
-      }
+      },
+      "thumbnail": "thumbnails/m-stationery.webp",
+      "detailImages": [
+        "showcase/m-stationery.webp"
+      ]
     },
     {
       "id": "m-night-sky",
@@ -13104,7 +13116,11 @@
             }
           }
         ]
-      }
+      },
+      "thumbnail": "thumbnails/m-night-sky.webp",
+      "detailImages": [
+        "showcase/m-night-sky.webp"
+      ]
     }
   ],
   "banners": [
