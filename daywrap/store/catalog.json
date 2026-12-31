@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-31",
   "economy": {
     "adReward": 10,
     "adDailyLimit": 5,
@@ -12343,6 +12343,768 @@
         "pattern": null,
         "tabIcons": null
       }
+    },
+    {
+      "id": "t-observatory",
+      "kind": "theme",
+      "name": {
+        "ko": "밤의 천문대",
+        "en": "Observatory at Night",
+        "en-GB": "Observatory at Night",
+        "ja": "夜の天文台",
+        "zh-Hans": "夜色天文台",
+        "zh-Hant": "夜空下的天文台",
+        "sv": "Observatoriet om natten",
+        "da": "Observatoriet om natten",
+        "nb": "Observatoriet om natten",
+        "nl": "De sterrenwacht bij nacht",
+        "de": "Sternwarte bei Nacht",
+        "fr": "L’observatoire de nuit",
+        "es": "El observatorio de noche",
+        "pt": "O observatório à noite",
+        "it": "L’osservatorio di notte",
+        "tr": "Gece gözlemevi",
+        "ru": "Ночная обсерватория",
+        "ar": "المرصد ليلًا",
+        "fr-CA": "L’observatoire de nuit",
+        "es-MX": "Observatorio nocturno"
+      },
+      "description": {
+        "ko": "짙은 남색 밤하늘에 은하수가 흐르고, 오늘 날짜와 탭 아이콘은 금빛으로 빛나요.",
+        "en": "A soft Milky Way crosses the navy sky. Gold accents highlight today and the selected tab.",
+        "ja": "深い紺色の空に浮かぶ天の川。今日の日付と選んだタブが金色に輝きます。",
+        "zh-Hans": "银河映在深蓝色的夜空中，今天的日期和选中的标签页点亮一抹金色。",
+        "zh-Hant": "深藍色的夜空浮現一道銀河，今天的日期和選取的分頁泛著金光。",
+        "sv": "Vintergatan lyser svagt på en mörkblå himmel. Dagens datum och den valda fliken går i guld.",
+        "da": "Mælkevejen lyser svagt på den mørkeblå himmel. Dagens dato og den valgte fane er markeret med guld.",
+        "nb": "Melkeveien lyser svakt på den mørkeblå himmelen. Dagens dato og den valgte fanen er markert i gull.",
+        "nl": "De Melkweg tekent zich af aan een nachtblauwe hemel. De datum van vandaag en het actieve tabblad lichten goud op.",
+        "de": "Die Milchstraße schimmert am tiefblauen Himmel. Das heutige Datum und der aktive Tab leuchten in Gold.",
+        "fr": "La Voie lactée se dessine sur un ciel bleu nuit. La date du jour et l’onglet actif se parent d’or.",
+        "fr-CA": "La Voie lactée traverse un ciel bleu nuit. La date d’aujourd’hui et l’onglet choisi brillent en doré.",
+        "es": "La Vía Láctea cruza el cielo azul marino. La fecha de hoy y la pestaña activa brillan en dorado.",
+        "es-MX": "La Vía Láctea ilumina el cielo azul marino. La fecha de hoy y la pestaña que elegiste se destacan en dorado.",
+        "pt": "A Via Láctea atravessa o céu azul-marinho. A data de hoje e a aba selecionada ganham um toque dourado.",
+        "it": "La Via Lattea attraversa un cielo blu notte. La data di oggi e la scheda attiva si illuminano d’oro.",
+        "tr": "Samanyolu lacivert gökyüzünde süzülürken bugünün tarihi ve seçili sekme altın sarısıyla öne çıkar.",
+        "ru": "На тёмно-синем небе мерцает Млечный Путь. Сегодняшняя дата и выбранная вкладка выделены золотым.",
+        "ar": "تمتد مجرة درب التبانة في سماء كحلية، ويبرز تاريخ اليوم وعلامة التبويب المختارة باللون الذهبي.",
+        "en-GB": "A soft Milky Way crosses the navy sky. Gold accents highlight today and the selected tab."
+      },
+      "price": 250,
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "addedAt": "2026-12-29",
+      "minAppVersion": "1.4.11",
+      "tags": [
+        "new",
+        "refined"
+      ],
+      "order": 2600,
+      "data": {
+        "base": "dark",
+        "colors": {
+          "background": "#08142A",
+          "surface": "#142741",
+          "surfaceMuted": "#1B2D49",
+          "panel": "#0D1B32",
+          "chip": "#203551",
+          "segmentPill": "#344968",
+          "text": "#F5F7FC",
+          "textMuted": "#C0D2EC",
+          "textSubtle": "#B5C8E2",
+          "todayRing": "#F2C981",
+          "primary": "#FFDA92",
+          "onPrimary": "#172137",
+          "primaryText": "#FFDF9E",
+          "primarySoft": "#3C3640",
+          "onPastel": "#101D34",
+          "accent": "#FFDA92",
+          "onAccent": "#172137",
+          "border": "#2E4565",
+          "floatingBar": "rgba(14, 30, 54, 0.95)"
+        },
+        "pattern": {
+          "kind": "pngTile",
+          "asset": "textures/observatory.png",
+          "tile": 256,
+          "color": "#FFDA92",
+          "preserveColors": true,
+          "opacity": 0.32
+        },
+        "tabIcons": {
+          "strokeWidth": 1.65,
+          "icons": {
+            "today": [
+              {
+                "d": "M12 3.2A8.8 8.8 0 1 0 20.8 12",
+                "fill": "selected"
+              },
+              {
+                "d": "M7.5 12L10.6 15.1L16 9.7",
+                "fill": "none"
+              },
+              {
+                "d": "M18 2L18.9 4.8L21.7 5.7L18.9 6.6L18 9.4L17.1 6.6L14.3 5.7L17.1 4.8Z",
+                "fill": "stroke"
+              }
+            ],
+            "routine": [
+              {
+                "d": "M20.2 10A8.5 8.5 0 0 0 5 7.3L4 8.9M4 4.4V8.9H8.5M3.8 14A8.5 8.5 0 0 0 19 16.7L20 15.1M20 19.6V15.1H15.5",
+                "fill": "none"
+              },
+              {
+                "d": "M13.5 8.9A3.5 3.5 0 1 0 15.1 13.7A3.4 3.4 0 0 1 13.5 8.9Z",
+                "fill": "selected"
+              }
+            ],
+            "calendar": [
+              {
+                "d": "M6 5H18Q21 5 21 8V18Q21 21 18 21H6Q3 21 3 18V8Q3 5 6 5Z",
+                "fill": "selected"
+              },
+              {
+                "d": "M7.5 3V7M16.5 3V7M3 10H21M7.4 16.8L10.6 13.8L14 16.8L16.8 13.3",
+                "fill": "none"
+              }
+            ],
+            "settings": [
+              {
+                "d": "M3 7H6M10 7H21M3 17H14M18 17H21",
+                "fill": "none"
+              },
+              {
+                "d": "M8 4L11 7L8 10L5 7ZM16 14L19 17L16 20L13 17Z",
+                "fill": "selected"
+              }
+            ],
+            "plus": [
+              {
+                "d": "M11 4V20M3 12H19",
+                "fill": "none"
+              },
+              {
+                "d": "M18.5 2.8V7.8M16 5.3H21",
+                "fill": "none"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "q-handmade-paper",
+      "kind": "quadrantBg",
+      "name": {
+        "ko": "종이 공방",
+        "en": "Paper Studio",
+        "en-GB": "Paper Studio",
+        "ja": "紙の工房",
+        "zh-Hans": "纸艺工坊",
+        "zh-Hant": "紙藝工坊",
+        "sv": "Pappersateljén",
+        "da": "Papirværkstedet",
+        "nb": "Papirverkstedet",
+        "nl": "Papieratelier",
+        "de": "Papierwerkstatt",
+        "fr": "Atelier papier",
+        "es": "Taller de papel",
+        "pt": "Ateliê de papel",
+        "it": "Laboratorio di carta",
+        "tr": "Kâğıt atölyesi",
+        "ru": "Бумажная мастерская",
+        "ar": "مرسم الورق",
+        "fr-CA": "Atelier de papier",
+        "es-MX": "Taller de papel"
+      },
+      "description": {
+        "ko": "한지부터 색종이 콜라주까지 다섯 가지 종이로 할 일 네 칸과 달력을 꾸며 보세요.",
+        "en": "Give your task quadrants and calendar five paper textures, from handmade hanji to a colorful collage.",
+        "ja": "手すきの韓紙から色紙のコラージュまで、5種類の紙で4つのタスク欄とカレンダーを彩れます。",
+        "zh-Hans": "从手工韩纸到彩纸拼贴，用五种纸张纹理装点四格待办和日历。",
+        "zh-Hant": "從手作韓紙到色紙拼貼，用五種紙張質感裝飾四格待辦和行事曆。",
+        "sv": "Ge dina fyra uppgiftsrutor och kalendern fem pappersytor, från handgjord hanji till färgglatt kollage.",
+        "da": "Pynt dine fire opgavefelter og kalenderen med fem papirtyper fra håndlavet hanji til en farverig collage.",
+        "nb": "Dekorer de fire oppgavefeltene og kalenderen med fem papirtyper, fra håndlaget hanji til fargerik kollasj.",
+        "nl": "Versier de vier taakvakken en je agenda met vijf papiersoorten, van handgemaakt hanji tot een kleurrijke collage.",
+        "de": "Gestalte deine vier Aufgabenfelder und den Kalender mit fünf Papierstrukturen, von handgeschöpftem Hanji bis zur bunten Collage.",
+        "fr": "Habillez les quatre cases de tâches et le calendrier de cinq textures de papier, du hanji artisanal au collage coloré.",
+        "fr-CA": "Décorez les quatre cases de tâches et le calendrier avec cinq textures de papier, du hanji fait main au collage de papier coloré.",
+        "es": "Decora los cuatro cuadrantes de tareas y el calendario con cinco texturas de papel, del hanji artesanal al collage de colores.",
+        "es-MX": "Personaliza tus cuatro espacios de tareas y tu calendario con cinco texturas, desde papel hanji hecho a mano hasta un collage de colores.",
+        "pt": "Decore os quatro quadrantes de tarefas e o calendário com cinco texturas de papel, do hanji artesanal à colagem colorida.",
+        "it": "Decora i quattro riquadri delle attività e il calendario con cinque tipi di carta, dall’hanji artigianale al collage colorato.",
+        "tr": "Dört görev kutusunu ve takvimini el yapımı hanjiden renkli kolaja uzanan beş farklı kâğıt dokusuyla süsle.",
+        "ru": "Украсьте четыре блока задач и календарь. На выбор пять текстур бумаги, от ханчжи ручной работы до цветного коллажа.",
+        "ar": "زيّن خانات المهام الأربع والتقويم بخمسة أنواع من الورق، من ورق الهانجي المصنوع يدويًا إلى قصاصات الورق الملوّن.",
+        "en-GB": "Give your task quadrants and calendar five paper textures, from handmade hanji to a colourful collage."
+      },
+      "price": 120,
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "rev": null,
+      "minAppVersion": "1.4.11",
+      "asset": null,
+      "files": 5,
+      "tags": [
+        "new",
+        "refined"
+      ],
+      "order": 2610,
+      "addedAt": "2026-12-29",
+      "featured": null,
+      "popular": null,
+      "data": {
+        "thumbnail": {
+          "layout": "2x2",
+          "size": 120,
+          "gap": 4,
+          "radius": 10,
+          "background": "panel",
+          "variants": "first4",
+          "colors": [
+            "ember",
+            "sky",
+            "sage",
+            "honey"
+          ],
+          "area": "all"
+        },
+        "calendar": {
+          "fills": [
+            "full",
+            "top",
+            "bottom"
+          ],
+          "cell": {
+            "width": 56,
+            "height": 100,
+            "inset": 3,
+            "radius": 8,
+            "bandRatio": 0.25,
+            "bandRadius": 6
+          },
+          "maxContrast": {
+            "light": 1.08,
+            "dark": 1.2,
+            "fullCoverLight": 1.06,
+            "fullCoverDark": 1.12,
+            "textureDark": 1.08
+          },
+          "tileScale": {
+            "lines": 0.75,
+            "grid": 0.75,
+            "dots": 0.75,
+            "gingham": 0.6,
+            "svgTile": 0.6,
+            "pngTile": 0.5
+          },
+          "minTile": {
+            "lines": 10,
+            "grid": 10,
+            "dots": 10,
+            "gingham": 12,
+            "svgTile": 22,
+            "pngTile": 48
+          },
+          "bandTileMax": 25,
+          "minStroke": 0.5,
+          "anchor": "weekRowOrigin",
+          "notUnder": [
+            "todayCircle",
+            "sticker"
+          ],
+          "over": [
+            "eventBar",
+            "numberMark"
+          ]
+        },
+        "variants": [
+          {
+            "key": "hanji",
+            "name": {
+              "ko": "수제 한지",
+              "en": "Handmade hanji",
+              "en-GB": "Handmade hanji",
+              "ja": "手すきの韓紙",
+              "zh-Hans": "手工韩纸",
+              "zh-Hant": "手工韓紙",
+              "sv": "Handgjort hanjipapper",
+              "da": "Håndlavet hanjipapir",
+              "nb": "Håndlaget hanjipapir",
+              "nl": "Handgeschept hanji",
+              "de": "Handgeschöpftes Hanji",
+              "fr": "Hanji artisanal",
+              "es": "Hanji artesanal",
+              "pt": "Hanji artesanal",
+              "it": "Hanji artigianale",
+              "tr": "El yapımı hanji",
+              "ru": "Ханджи ручной работы",
+              "ar": "ورق هانجي يدوي الصنع",
+              "fr-CA": "Hanji fait main",
+              "es-MX": "Hanji artesanal"
+            },
+            "kind": "pngTile",
+            "asset": "textures/handmade-hanji.png",
+            "tile": 128,
+            "preserveColors": true,
+            "maxOpacity": 0.85,
+            "fullCover": false,
+            "ink": "dot"
+          },
+          {
+            "key": "watercolor",
+            "name": {
+              "ko": "수채화지",
+              "en": "Watercolor paper",
+              "en-GB": "Watercolour paper",
+              "ja": "水彩紙",
+              "zh-Hans": "水彩纸",
+              "zh-Hant": "水彩紙",
+              "sv": "Akvarellpapper",
+              "da": "Akvarelpapir",
+              "nb": "Akvarellpapir",
+              "nl": "Aquarelpapier",
+              "de": "Aquarellpapier",
+              "fr": "Papier aquarelle",
+              "es": "Papel de acuarela",
+              "pt": "Papel para aquarela",
+              "it": "Carta per acquerello",
+              "tr": "Sulu boya kâğıdı",
+              "ru": "Акварельная бумага",
+              "ar": "ورق الألوان المائية",
+              "fr-CA": "Papier aquarelle",
+              "es-MX": "Papel para acuarela"
+            },
+            "kind": "pngTile",
+            "asset": "textures/handmade-watercolor.png",
+            "tile": 128,
+            "preserveColors": true,
+            "maxOpacity": 0.85,
+            "fullCover": false,
+            "ink": "dot"
+          },
+          {
+            "key": "kraft",
+            "name": {
+              "ko": "크라프트지",
+              "en": "Kraft paper",
+              "en-GB": "Kraft paper",
+              "ja": "クラフト紙",
+              "zh-Hans": "牛皮纸",
+              "zh-Hant": "牛皮紙",
+              "sv": "Kraftpapper",
+              "da": "Kraftpapir",
+              "nb": "Kraftpapir",
+              "nl": "Kraftpapier",
+              "de": "Kraftpapier",
+              "fr": "Papier kraft",
+              "es": "Papel kraft",
+              "pt": "Papel kraft",
+              "it": "Carta kraft",
+              "tr": "Kraft kâğıdı",
+              "ru": "Крафт-бумага",
+              "ar": "ورق كرافت",
+              "fr-CA": "Papier kraft",
+              "es-MX": "Papel kraft"
+            },
+            "kind": "pngTile",
+            "asset": "textures/handmade-kraft.png",
+            "tile": 128,
+            "preserveColors": true,
+            "maxOpacity": 0.85,
+            "fullCover": false,
+            "ink": "dot"
+          },
+          {
+            "key": "cotton",
+            "name": {
+              "ko": "코튼 페이퍼",
+              "en": "Cotton paper",
+              "en-GB": "Cotton paper",
+              "ja": "コットンペーパー",
+              "zh-Hans": "纯棉纸",
+              "zh-Hant": "純棉紙",
+              "sv": "Bomullspapper",
+              "da": "Bomuldspapir",
+              "nb": "Bomullspapir",
+              "nl": "Katoenpapier",
+              "de": "Baumwollpapier",
+              "fr": "Papier coton",
+              "es": "Papel de algodón",
+              "pt": "Papel de algodão",
+              "it": "Carta di cotone",
+              "tr": "Pamuklu kâğıt",
+              "ru": "Хлопковая бумага",
+              "ar": "ورق قطني",
+              "fr-CA": "Papier de coton",
+              "es-MX": "Papel de algodón"
+            },
+            "kind": "pngTile",
+            "asset": "textures/handmade-cotton.png",
+            "tile": 128,
+            "preserveColors": true,
+            "maxOpacity": 0.85,
+            "fullCover": false,
+            "ink": "dot"
+          },
+          {
+            "key": "collage",
+            "name": {
+              "ko": "색종이 콜라주",
+              "en": "Colored paper collage",
+              "en-GB": "Coloured paper collage",
+              "ja": "色紙のちぎり絵",
+              "zh-Hans": "彩纸撕贴画",
+              "zh-Hant": "色紙撕貼畫",
+              "sv": "Färgpapperscollage",
+              "da": "Collage af farvet papir",
+              "nb": "Kollasj av farget papir",
+              "nl": "Collage van gekleurd papier",
+              "de": "Buntpapier-Collage",
+              "fr": "Collage de papiers colorés",
+              "es": "Collage de papel de colores",
+              "pt": "Colagem de papel colorido",
+              "it": "Collage di carta colorata",
+              "tr": "Renkli kâğıt kolajı",
+              "ru": "Коллаж из цветной бумаги",
+              "ar": "كولاج من الورق الملوّن",
+              "fr-CA": "Collage de papier coloré",
+              "es-MX": "Collage de papel de colores"
+            },
+            "kind": "pngTile",
+            "asset": "textures/handmade-collage.png",
+            "tile": 128,
+            "preserveColors": true,
+            "maxOpacity": 0.85,
+            "fullCover": false,
+            "ink": "dot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-stationery",
+      "kind": "marks",
+      "name": {
+        "ko": "문구함",
+        "en": "Stationery",
+        "ja": "文具箱",
+        "zh-Hans": "文具盒",
+        "zh-Hant": "文具盒",
+        "sv": "Pennfodral",
+        "da": "Penalhus",
+        "nb": "Pennal",
+        "nl": "Etui",
+        "de": "Federmäppchen",
+        "fr": "Trousse",
+        "es": "Estuche",
+        "pt": "Estojo",
+        "it": "Astuccio",
+        "tr": "Kalem kutusu",
+        "ru": "Пенал",
+        "ar": "مقلمة",
+        "en-GB": "Stationery",
+        "fr-CA": "Papeterie",
+        "es-MX": "Papelería"
+      },
+      "description": {
+        "ko": "약속한 날엔 클립을, 마감일엔 책갈피를. 네 가지 문구로 날짜에 표시해 보세요.",
+        "en": "Clip a date, bookmark a deadline or pick one of two other stationery marks.",
+        "ja": "約束の日にはクリップ、締め切りにはしおり。4種類の文具で日付に目印をつけられます。",
+        "zh-Hans": "约会用回形针，截止日用书签。选四种文具中的一种标记日期。",
+        "zh-Hant": "約會用迴紋針，截止日用書籤。四款文具任你挑，為日期做記號。",
+        "sv": "Ett gem för mötet och ett bokmärke för sista dagen. Välj bland fyra sätt att markera datum.",
+        "da": "En papirclips til mødet og et bogmærke til fristen. Vælg mellem fire markeringer til dine datoer.",
+        "nb": "En binders til møtet og et bokmerke til fristen. Velg blant fire måter å markere datoer på.",
+        "nl": "Een paperclip voor je afspraak en een bladwijzer voor je deadline. Kies uit vier datummarkeringen.",
+        "de": "Eine Büroklammer für den Termin, ein Lesezeichen für die Frist. Vier Motive stehen zur Wahl.",
+        "fr": "Un trombone pour un rendez-vous, un marque-page pour une échéance. Choisissez parmi quatre motifs de papeterie.",
+        "fr-CA": "Un trombone pour un rendez-vous, un signet pour une date limite. Faites votre choix parmi quatre articles de papeterie.",
+        "es": "Un clip para una cita y un marcapáginas para una fecha límite. Elige entre cuatro motivos de papelería.",
+        "es-MX": "Un clip para tu cita y un separador para la fecha de entrega. Elige entre cuatro artículos de papelería para marcar tus fechas.",
+        "pt": "Um clipe para a reunião e um marcador de página para o prazo de entrega. Escolha entre quatro itens de papelaria.",
+        "it": "Una graffetta per un appuntamento, un segnalibro per una scadenza. Scegli fra quattro articoli di cancelleria.",
+        "tr": "Randevuna ataş, teslim tarihine kitap ayracı ekle. Tarihleri işaretlemek için dört kırtasiye malzemesinden birini seç.",
+        "ru": "Скрепка для встречи, закладка для срока сдачи. Выберите одну из четырёх отметок для даты.",
+        "ar": "مشبك لموعدك وفاصل لآخر يوم للتسليم. اختر من بين أربع أدوات مكتبية لتمييز التواريخ.",
+        "en-GB": "Clip a date, bookmark a deadline or pick one of two other stationery marks."
+      },
+      "price": 100,
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "minAppVersion": "1.4.11",
+      "tags": [
+        "new"
+      ],
+      "order": 2620,
+      "addedAt": "2026-12-29",
+      "data": {
+        "styles": [
+          {
+            "key": "paper-tape",
+            "name": {
+              "ko": "마스킹테이프",
+              "en": "Washi Tape",
+              "ja": "マスキングテープ",
+              "zh-Hans": "和纸胶带",
+              "zh-Hant": "紙膠帶",
+              "sv": "Washitejp",
+              "da": "Washitape",
+              "nb": "Washiteip",
+              "nl": "Washitape",
+              "de": "Washi-Tape",
+              "fr": "Ruban décoratif",
+              "es": "Cinta decorativa",
+              "pt": "Fita decorativa",
+              "it": "Nastro decorativo",
+              "tr": "Desenli bant",
+              "ru": "Декоративный скотч",
+              "ar": "شريط مزخرف",
+              "en-GB": "Washi Tape",
+              "fr-CA": "Ruban washi",
+              "es-MX": "Cinta washi"
+            }
+          },
+          {
+            "key": "paper-clip",
+            "name": {
+              "ko": "클립",
+              "en": "Paper Clip",
+              "ja": "クリップ",
+              "zh-Hans": "回形针",
+              "zh-Hant": "迴紋針",
+              "sv": "Gem",
+              "da": "Papirclips",
+              "nb": "Binders",
+              "nl": "Paperclip",
+              "de": "Büroklammer",
+              "fr": "Trombone",
+              "es": "Clip",
+              "pt": "Clipe",
+              "it": "Graffetta",
+              "tr": "Ataş",
+              "ru": "Скрепка",
+              "ar": "مشبك ورق",
+              "en-GB": "Paper Clip",
+              "fr-CA": "Trombone",
+              "es-MX": "Clip"
+            }
+          },
+          {
+            "key": "paper-memo",
+            "name": {
+              "ko": "접힌 메모지",
+              "en": "Folded Note",
+              "ja": "折り目のついたメモ",
+              "zh-Hans": "折角便签",
+              "zh-Hant": "摺角便條",
+              "sv": "Vikt lapp",
+              "da": "Foldet seddel",
+              "nb": "Brettet lapp",
+              "nl": "Gevouwen briefje",
+              "de": "Gefalteter Zettel",
+              "fr": "Note pliée",
+              "es": "Nota doblada",
+              "pt": "Bilhete dobrado",
+              "it": "Biglietto piegato",
+              "tr": "Katlanmış not",
+              "ru": "Сложенная записка",
+              "ar": "ورقة مطوية",
+              "en-GB": "Folded Note",
+              "fr-CA": "Note pliée",
+              "es-MX": "Nota doblada"
+            }
+          },
+          {
+            "key": "paper-bookmark",
+            "name": {
+              "ko": "책갈피",
+              "en": "Bookmark",
+              "ja": "しおり",
+              "zh-Hans": "书签",
+              "zh-Hant": "書籤",
+              "sv": "Bokmärke",
+              "da": "Bogmærke",
+              "nb": "Bokmerke",
+              "nl": "Bladwijzer",
+              "de": "Lesezeichen",
+              "fr": "Marque-page",
+              "es": "Marcapáginas",
+              "pt": "Marcador de página",
+              "it": "Segnalibro",
+              "tr": "Kitap ayracı",
+              "ru": "Закладка",
+              "ar": "علامة كتاب",
+              "en-GB": "Bookmark",
+              "fr-CA": "Signet",
+              "es-MX": "Separador"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-night-sky",
+      "kind": "marks",
+      "name": {
+        "ko": "밤하늘",
+        "en": "Night Sky",
+        "ja": "夜空",
+        "zh-Hans": "夜空",
+        "zh-Hant": "夜空",
+        "sv": "Natthimmel",
+        "da": "Nattehimmel",
+        "nb": "Nattehimmel",
+        "nl": "Nachtelijke hemel",
+        "de": "Nachthimmel",
+        "fr": "Ciel nocturne",
+        "es": "Cielo nocturno",
+        "pt": "Céu noturno",
+        "it": "Cielo notturno",
+        "tr": "Gece gökyüzü",
+        "ru": "Ночное небо",
+        "ar": "سماء الليل",
+        "en-GB": "Night Sky",
+        "fr-CA": "Ciel de nuit",
+        "es-MX": "Cielo nocturno"
+      },
+      "description": {
+        "ko": "초승달이 날짜를 감싸고 별똥별이 숫자 밑을 지나가요. 네 가지 모양 중에서 골라 보세요.",
+        "en": "Wrap a date in a crescent moon or underline it with a shooting star. Choose from four night sky marks.",
+        "ja": "日付を包む三日月に、数字の下をすっと流れる星。夜空の目印は全部で4種類です。",
+        "zh-Hans": "让弯月环抱日期，或让流星划过数字下方。共有四种夜空标记可选。",
+        "zh-Hant": "讓彎月環抱日期，或讓流星劃過數字下方。共有四款夜空記號可選。",
+        "sv": "Låt en månskära rama in datumet eller ett stjärnfall stryka under det. Välj bland fyra motiv.",
+        "da": "Sæt en månesegl om datoen, eller lad et stjerneskud strege den under. Vælg mellem fire motiver.",
+        "nb": "La en månesigd ramme inn datoen eller et stjerneskudd understreke den. Velg blant fire motiver.",
+        "nl": "Zet een maansikkel om de datum of onderstreep hem met een vallende ster. Je kunt kiezen uit vier motieven.",
+        "de": "Eine Mondsichel umrahmt das Datum, eine Sternschnuppe unterstreicht es. Wähle aus vier Motiven.",
+        "fr": "Un croissant de lune autour de la date ou une étoile filante pour la souligner ? Quatre motifs au choix.",
+        "fr-CA": "Entourez la date d’un croissant de lune ou soulignez-la d’une étoile filante. Quatre motifs sont offerts.",
+        "es": "Rodea la fecha con una luna creciente o subráyala con una estrella fugaz. Hay cuatro motivos para elegir.",
+        "es-MX": "Enmarca la fecha con una luna creciente o subráyala con una estrella fugaz. Elige uno de los cuatro diseños.",
+        "pt": "Envolva a data com uma lua crescente ou sublinhe o número com uma estrela cadente. São quatro opções.",
+        "it": "Una falce di luna avvolge la data, una stella cadente la sottolinea. Scegli tra quattro motivi.",
+        "tr": "Tarihi hilalle çevrele veya kayan yıldızla altını çiz. Dört gökyüzü motifi arasından seçim yap.",
+        "ru": "Полумесяц огибает дату, а падающая звезда подчёркивает её. На выбор четыре небесных мотива.",
+        "ar": "أحط التاريخ بهلال أو ضع تحته شهابًا. اختر من بين أربعة أشكال مستوحاة من سماء الليل.",
+        "en-GB": "Wrap a date in a crescent moon or underline it with a shooting star. Choose from four night sky marks."
+      },
+      "price": 100,
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "minAppVersion": "1.4.11",
+      "tags": [
+        "new"
+      ],
+      "order": 2630,
+      "addedAt": "2026-12-29",
+      "data": {
+        "styles": [
+          {
+            "key": "night-orbit",
+            "name": {
+              "ko": "행성 궤도",
+              "en": "Planetary Orbit",
+              "ja": "惑星の軌道",
+              "zh-Hans": "行星轨道",
+              "zh-Hant": "行星軌道",
+              "sv": "Planetbana",
+              "da": "Planetbane",
+              "nb": "Planetbane",
+              "nl": "Planeetbaan",
+              "de": "Planetenbahn",
+              "fr": "Orbite planétaire",
+              "es": "Órbita planetaria",
+              "pt": "Órbita planetária",
+              "it": "Orbita planetaria",
+              "tr": "Gezegen yörüngesi",
+              "ru": "Орбита планеты",
+              "ar": "مدار كوكب",
+              "en-GB": "Planetary Orbit",
+              "fr-CA": "Orbite",
+              "es-MX": "Órbita planetaria"
+            }
+          },
+          {
+            "key": "night-moon",
+            "name": {
+              "ko": "초승달",
+              "en": "Crescent Moon",
+              "ja": "三日月",
+              "zh-Hans": "弯月",
+              "zh-Hant": "彎月",
+              "sv": "Månskära",
+              "da": "Månesegl",
+              "nb": "Månesigd",
+              "nl": "Maansikkel",
+              "de": "Mondsichel",
+              "fr": "Croissant de lune",
+              "es": "Luna creciente",
+              "pt": "Lua crescente",
+              "it": "Falce di luna",
+              "tr": "Hilal",
+              "ru": "Полумесяц",
+              "ar": "هلال",
+              "en-GB": "Crescent Moon",
+              "fr-CA": "Croissant de lune",
+              "es-MX": "Luna creciente"
+            }
+          },
+          {
+            "key": "night-comet",
+            "name": {
+              "ko": "별똥별",
+              "en": "Shooting Star",
+              "ja": "流れ星",
+              "zh-Hans": "流星",
+              "zh-Hant": "流星",
+              "sv": "Stjärnfall",
+              "da": "Stjerneskud",
+              "nb": "Stjerneskudd",
+              "nl": "Vallende ster",
+              "de": "Sternschnuppe",
+              "fr": "Étoile filante",
+              "es": "Estrella fugaz",
+              "pt": "Estrela cadente",
+              "it": "Stella cadente",
+              "tr": "Kayan yıldız",
+              "ru": "Падающая звезда",
+              "ar": "شهاب",
+              "en-GB": "Shooting Star",
+              "fr-CA": "Étoile filante",
+              "es-MX": "Estrella fugaz"
+            }
+          },
+          {
+            "key": "night-stars",
+            "name": {
+              "ko": "별자리",
+              "en": "Constellation",
+              "ja": "星座",
+              "zh-Hans": "星座",
+              "zh-Hant": "星座",
+              "sv": "Stjärnbild",
+              "da": "Stjernebillede",
+              "nb": "Stjernebilde",
+              "nl": "Sterrenbeeld",
+              "de": "Sternbild",
+              "fr": "Constellation",
+              "es": "Constelación",
+              "pt": "Constelação",
+              "it": "Costellazione",
+              "tr": "Takımyıldız",
+              "ru": "Созвездие",
+              "ar": "كوكبة",
+              "en-GB": "Constellation",
+              "fr-CA": "Constellation",
+              "es-MX": "Constelación"
+            }
+          }
+        ]
+      }
     }
   ],
   "banners": [
@@ -12399,6 +13161,238 @@
       "endAt": null,
       "minAppVersion": "1.4.2",
       "order": 1
+    },
+    {
+      "id": "launch-t-observatory",
+      "image": {
+        "2x": "banners/t-observatory@2x.webp",
+        "3x": "banners/t-observatory@3x.webp"
+      },
+      "title": {
+        "ko": "밤의 천문대",
+        "en": "Observatory at Night",
+        "en-GB": "Observatory at Night",
+        "ja": "夜の天文台",
+        "zh-Hans": "夜色天文台",
+        "zh-Hant": "夜空下的天文台",
+        "sv": "Observatoriet om natten",
+        "da": "Observatoriet om natten",
+        "nb": "Observatoriet om natten",
+        "nl": "De sterrenwacht bij nacht",
+        "de": "Sternwarte bei Nacht",
+        "fr": "L’observatoire de nuit",
+        "es": "El observatorio de noche",
+        "pt": "O observatório à noite",
+        "it": "L’osservatorio di notte",
+        "tr": "Gece gözlemevi",
+        "ru": "Ночная обсерватория",
+        "ar": "المرصد ليلًا",
+        "fr-CA": "L’observatoire de nuit",
+        "es-MX": "Observatorio nocturno"
+      },
+      "alt": {
+        "ko": "짙은 남색 밤하늘에 은하수가 흐르고, 오늘 날짜와 탭 아이콘은 금빛으로 빛나요.",
+        "en": "A soft Milky Way crosses the navy sky. Gold accents highlight today and the selected tab.",
+        "ja": "深い紺色の空に浮かぶ天の川。今日の日付と選んだタブが金色に輝きます。",
+        "zh-Hans": "银河映在深蓝色的夜空中，今天的日期和选中的标签页点亮一抹金色。",
+        "zh-Hant": "深藍色的夜空浮現一道銀河，今天的日期和選取的分頁泛著金光。",
+        "sv": "Vintergatan lyser svagt på en mörkblå himmel. Dagens datum och den valda fliken går i guld.",
+        "da": "Mælkevejen lyser svagt på den mørkeblå himmel. Dagens dato og den valgte fane er markeret med guld.",
+        "nb": "Melkeveien lyser svakt på den mørkeblå himmelen. Dagens dato og den valgte fanen er markert i gull.",
+        "nl": "De Melkweg tekent zich af aan een nachtblauwe hemel. De datum van vandaag en het actieve tabblad lichten goud op.",
+        "de": "Die Milchstraße schimmert am tiefblauen Himmel. Das heutige Datum und der aktive Tab leuchten in Gold.",
+        "fr": "La Voie lactée se dessine sur un ciel bleu nuit. La date du jour et l’onglet actif se parent d’or.",
+        "fr-CA": "La Voie lactée traverse un ciel bleu nuit. La date d’aujourd’hui et l’onglet choisi brillent en doré.",
+        "es": "La Vía Láctea cruza el cielo azul marino. La fecha de hoy y la pestaña activa brillan en dorado.",
+        "es-MX": "La Vía Láctea ilumina el cielo azul marino. La fecha de hoy y la pestaña que elegiste se destacan en dorado.",
+        "pt": "A Via Láctea atravessa o céu azul-marinho. A data de hoje e a aba selecionada ganham um toque dourado.",
+        "it": "La Via Lattea attraversa un cielo blu notte. La data di oggi e la scheda attiva si illuminano d’oro.",
+        "tr": "Samanyolu lacivert gökyüzünde süzülürken bugünün tarihi ve seçili sekme altın sarısıyla öne çıkar.",
+        "ru": "На тёмно-синем небе мерцает Млечный Путь. Сегодняшняя дата и выбранная вкладка выделены золотым.",
+        "ar": "تمتد مجرة درب التبانة في سماء كحلية، ويبرز تاريخ اليوم وعلامة التبويب المختارة باللون الذهبي.",
+        "en-GB": "A soft Milky Way crosses the navy sky. Gold accents highlight today and the selected tab."
+      },
+      "target": {
+        "item": "t-observatory"
+      },
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "minAppVersion": "1.4.11",
+      "order": 1
+    },
+    {
+      "id": "launch-q-handmade-paper",
+      "image": {
+        "2x": "banners/q-handmade-paper@2x.webp",
+        "3x": "banners/q-handmade-paper@3x.webp"
+      },
+      "title": {
+        "ko": "종이 공방",
+        "en": "Paper Studio",
+        "en-GB": "Paper Studio",
+        "ja": "紙の工房",
+        "zh-Hans": "纸艺工坊",
+        "zh-Hant": "紙藝工坊",
+        "sv": "Pappersateljén",
+        "da": "Papirværkstedet",
+        "nb": "Papirverkstedet",
+        "nl": "Papieratelier",
+        "de": "Papierwerkstatt",
+        "fr": "Atelier papier",
+        "es": "Taller de papel",
+        "pt": "Ateliê de papel",
+        "it": "Laboratorio di carta",
+        "tr": "Kâğıt atölyesi",
+        "ru": "Бумажная мастерская",
+        "ar": "مرسم الورق",
+        "fr-CA": "Atelier de papier",
+        "es-MX": "Taller de papel"
+      },
+      "alt": {
+        "ko": "한지부터 색종이 콜라주까지 다섯 가지 종이로 할 일 네 칸과 달력을 꾸며 보세요.",
+        "en": "Give your task quadrants and calendar five paper textures, from handmade hanji to a colorful collage.",
+        "ja": "手すきの韓紙から色紙のコラージュまで、5種類の紙で4つのタスク欄とカレンダーを彩れます。",
+        "zh-Hans": "从手工韩纸到彩纸拼贴，用五种纸张纹理装点四格待办和日历。",
+        "zh-Hant": "從手作韓紙到色紙拼貼，用五種紙張質感裝飾四格待辦和行事曆。",
+        "sv": "Ge dina fyra uppgiftsrutor och kalendern fem pappersytor, från handgjord hanji till färgglatt kollage.",
+        "da": "Pynt dine fire opgavefelter og kalenderen med fem papirtyper fra håndlavet hanji til en farverig collage.",
+        "nb": "Dekorer de fire oppgavefeltene og kalenderen med fem papirtyper, fra håndlaget hanji til fargerik kollasj.",
+        "nl": "Versier de vier taakvakken en je agenda met vijf papiersoorten, van handgemaakt hanji tot een kleurrijke collage.",
+        "de": "Gestalte deine vier Aufgabenfelder und den Kalender mit fünf Papierstrukturen, von handgeschöpftem Hanji bis zur bunten Collage.",
+        "fr": "Habillez les quatre cases de tâches et le calendrier de cinq textures de papier, du hanji artisanal au collage coloré.",
+        "fr-CA": "Décorez les quatre cases de tâches et le calendrier avec cinq textures de papier, du hanji fait main au collage de papier coloré.",
+        "es": "Decora los cuatro cuadrantes de tareas y el calendario con cinco texturas de papel, del hanji artesanal al collage de colores.",
+        "es-MX": "Personaliza tus cuatro espacios de tareas y tu calendario con cinco texturas, desde papel hanji hecho a mano hasta un collage de colores.",
+        "pt": "Decore os quatro quadrantes de tarefas e o calendário com cinco texturas de papel, do hanji artesanal à colagem colorida.",
+        "it": "Decora i quattro riquadri delle attività e il calendario con cinque tipi di carta, dall’hanji artigianale al collage colorato.",
+        "tr": "Dört görev kutusunu ve takvimini el yapımı hanjiden renkli kolaja uzanan beş farklı kâğıt dokusuyla süsle.",
+        "ru": "Украсьте четыре блока задач и календарь. На выбор пять текстур бумаги, от ханчжи ручной работы до цветного коллажа.",
+        "ar": "زيّن خانات المهام الأربع والتقويم بخمسة أنواع من الورق، من ورق الهانجي المصنوع يدويًا إلى قصاصات الورق الملوّن.",
+        "en-GB": "Give your task quadrants and calendar five paper textures, from handmade hanji to a colourful collage."
+      },
+      "target": {
+        "item": "q-handmade-paper"
+      },
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "minAppVersion": "1.4.11",
+      "order": 2
+    },
+    {
+      "id": "launch-m-stationery",
+      "image": {
+        "2x": "banners/m-stationery@2x.webp",
+        "3x": "banners/m-stationery@3x.webp"
+      },
+      "title": {
+        "ko": "문구함",
+        "en": "Stationery",
+        "ja": "文具箱",
+        "zh-Hans": "文具盒",
+        "zh-Hant": "文具盒",
+        "sv": "Pennfodral",
+        "da": "Penalhus",
+        "nb": "Pennal",
+        "nl": "Etui",
+        "de": "Federmäppchen",
+        "fr": "Trousse",
+        "es": "Estuche",
+        "pt": "Estojo",
+        "it": "Astuccio",
+        "tr": "Kalem kutusu",
+        "ru": "Пенал",
+        "ar": "مقلمة",
+        "en-GB": "Stationery",
+        "fr-CA": "Papeterie",
+        "es-MX": "Papelería"
+      },
+      "alt": {
+        "ko": "약속한 날엔 클립을, 마감일엔 책갈피를. 네 가지 문구로 날짜에 표시해 보세요.",
+        "en": "Clip a date, bookmark a deadline or pick one of two other stationery marks.",
+        "ja": "約束の日にはクリップ、締め切りにはしおり。4種類の文具で日付に目印をつけられます。",
+        "zh-Hans": "约会用回形针，截止日用书签。选四种文具中的一种标记日期。",
+        "zh-Hant": "約會用迴紋針，截止日用書籤。四款文具任你挑，為日期做記號。",
+        "sv": "Ett gem för mötet och ett bokmärke för sista dagen. Välj bland fyra sätt att markera datum.",
+        "da": "En papirclips til mødet og et bogmærke til fristen. Vælg mellem fire markeringer til dine datoer.",
+        "nb": "En binders til møtet og et bokmerke til fristen. Velg blant fire måter å markere datoer på.",
+        "nl": "Een paperclip voor je afspraak en een bladwijzer voor je deadline. Kies uit vier datummarkeringen.",
+        "de": "Eine Büroklammer für den Termin, ein Lesezeichen für die Frist. Vier Motive stehen zur Wahl.",
+        "fr": "Un trombone pour un rendez-vous, un marque-page pour une échéance. Choisissez parmi quatre motifs de papeterie.",
+        "fr-CA": "Un trombone pour un rendez-vous, un signet pour une date limite. Faites votre choix parmi quatre articles de papeterie.",
+        "es": "Un clip para una cita y un marcapáginas para una fecha límite. Elige entre cuatro motivos de papelería.",
+        "es-MX": "Un clip para tu cita y un separador para la fecha de entrega. Elige entre cuatro artículos de papelería para marcar tus fechas.",
+        "pt": "Um clipe para a reunião e um marcador de página para o prazo de entrega. Escolha entre quatro itens de papelaria.",
+        "it": "Una graffetta per un appuntamento, un segnalibro per una scadenza. Scegli fra quattro articoli di cancelleria.",
+        "tr": "Randevuna ataş, teslim tarihine kitap ayracı ekle. Tarihleri işaretlemek için dört kırtasiye malzemesinden birini seç.",
+        "ru": "Скрепка для встречи, закладка для срока сдачи. Выберите одну из четырёх отметок для даты.",
+        "ar": "مشبك لموعدك وفاصل لآخر يوم للتسليم. اختر من بين أربع أدوات مكتبية لتمييز التواريخ.",
+        "en-GB": "Clip a date, bookmark a deadline or pick one of two other stationery marks."
+      },
+      "target": {
+        "item": "m-stationery"
+      },
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "minAppVersion": "1.4.11",
+      "order": 3
+    },
+    {
+      "id": "launch-m-night-sky",
+      "image": {
+        "2x": "banners/m-night-sky@2x.webp",
+        "3x": "banners/m-night-sky@3x.webp"
+      },
+      "title": {
+        "ko": "밤하늘",
+        "en": "Night Sky",
+        "ja": "夜空",
+        "zh-Hans": "夜空",
+        "zh-Hant": "夜空",
+        "sv": "Natthimmel",
+        "da": "Nattehimmel",
+        "nb": "Nattehimmel",
+        "nl": "Nachtelijke hemel",
+        "de": "Nachthimmel",
+        "fr": "Ciel nocturne",
+        "es": "Cielo nocturno",
+        "pt": "Céu noturno",
+        "it": "Cielo notturno",
+        "tr": "Gece gökyüzü",
+        "ru": "Ночное небо",
+        "ar": "سماء الليل",
+        "en-GB": "Night Sky",
+        "fr-CA": "Ciel de nuit",
+        "es-MX": "Cielo nocturno"
+      },
+      "alt": {
+        "ko": "초승달이 날짜를 감싸고 별똥별이 숫자 밑을 지나가요. 네 가지 모양 중에서 골라 보세요.",
+        "en": "Wrap a date in a crescent moon or underline it with a shooting star. Choose from four night sky marks.",
+        "ja": "日付を包む三日月に、数字の下をすっと流れる星。夜空の目印は全部で4種類です。",
+        "zh-Hans": "让弯月环抱日期，或让流星划过数字下方。共有四种夜空标记可选。",
+        "zh-Hant": "讓彎月環抱日期，或讓流星劃過數字下方。共有四款夜空記號可選。",
+        "sv": "Låt en månskära rama in datumet eller ett stjärnfall stryka under det. Välj bland fyra motiv.",
+        "da": "Sæt en månesegl om datoen, eller lad et stjerneskud strege den under. Vælg mellem fire motiver.",
+        "nb": "La en månesigd ramme inn datoen eller et stjerneskudd understreke den. Velg blant fire motiver.",
+        "nl": "Zet een maansikkel om de datum of onderstreep hem met een vallende ster. Je kunt kiezen uit vier motieven.",
+        "de": "Eine Mondsichel umrahmt das Datum, eine Sternschnuppe unterstreicht es. Wähle aus vier Motiven.",
+        "fr": "Un croissant de lune autour de la date ou une étoile filante pour la souligner ? Quatre motifs au choix.",
+        "fr-CA": "Entourez la date d’un croissant de lune ou soulignez-la d’une étoile filante. Quatre motifs sont offerts.",
+        "es": "Rodea la fecha con una luna creciente o subráyala con una estrella fugaz. Hay cuatro motivos para elegir.",
+        "es-MX": "Enmarca la fecha con una luna creciente o subráyala con una estrella fugaz. Elige uno de los cuatro diseños.",
+        "pt": "Envolva a data com uma lua crescente ou sublinhe o número com uma estrela cadente. São quatro opções.",
+        "it": "Una falce di luna avvolge la data, una stella cadente la sottolinea. Scegli tra quattro motivi.",
+        "tr": "Tarihi hilalle çevrele veya kayan yıldızla altını çiz. Dört gökyüzü motifi arasından seçim yap.",
+        "ru": "Полумесяц огибает дату, а падающая звезда подчёркивает её. На выбор четыре небесных мотива.",
+        "ar": "أحط التاريخ بهلال أو ضع تحته شهابًا. اختر من بين أربعة أشكال مستوحاة من سماء الليل.",
+        "en-GB": "Wrap a date in a crescent moon or underline it with a shooting star. Choose from four night sky marks."
+      },
+      "target": {
+        "item": "m-night-sky"
+      },
+      "startAt": "2026-12-29",
+      "endAt": null,
+      "minAppVersion": "1.4.11",
+      "order": 4
     }
   ]
 }
